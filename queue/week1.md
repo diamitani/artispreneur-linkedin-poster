@@ -13,7 +13,7 @@ Free to start. Art means business.
 
 Try it: artispreneur.com
 
-## DAY 2 - Thu Dec 10 - The Directory
+## DAY 2 - Thu Dec 10 - The Directory - SCHEDULED 2026-12-10T14:00Z bufferPostId=6b19774da168942c29cf7832
 The music industry runs on contacts. Most artists don't have them.
 
 Our Directory puts 50,000+ industry contacts in your hands: venues, press, playlist curators, music supervisors, radio. The same lists gatekeepers charge for, searchable and ready to pitch.

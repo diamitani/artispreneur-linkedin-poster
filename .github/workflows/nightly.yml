@@ -1,0 +1,43 @@
+name: nightly-linkedin-poster
+
+on:
+  schedule:
+    # 10:15 PM Central (04:15 UTC during CST; 11:15 PM during CDT - both fine)
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run poster
+        env:
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+          OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
+        run: |
+          python poster.py; echo "poster exit: $?" | tee poster-status.txt
+          exit 0
+
+      - name: Commit queue updates
+        run: |
+          git config user.name "artispreneur-poster"
+          git config user.email "poster@artispreneur.com"
+          git add queue/week1.md poster-status.txt
+          git diff --cached --quiet || git commit -m "nightly poster run $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+
+      - name: Fail loudly if Buffer failed
+        run: |
+          if grep -q "poster exit: 2" poster-status.txt; then
+            echo "::error::Buffer schedule failed - 10 AM browser fallback owns today's post"
+            exit 1
+          fi

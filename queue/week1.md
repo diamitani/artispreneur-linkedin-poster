@@ -22,7 +22,7 @@ Stop asking who to email. Start emailing.
 
 Free with your account: artispreneur.com
 
-## DAY 3 - Fri Dec 11 - Your EPK, done right
+## DAY 3 - Fri Dec 11 - Your EPK, done right - SCHEDULED 2026-12-11T14:00Z bufferPostId=6b1b01caaffe20aa213bfd4a
 Bookers decide in under a minute. If your press kit is a folder of links, you're losing gigs you never hear about.
 
 Build an EPK that gets replies: your story, your best tracks, your photos, your press, one clean page. Built in minutes, easy to update when the next single drops.

@@ -29,7 +29,7 @@ Build an EPK that gets replies: your story, your best tracks, your photos, your 
 
 Your one stop shop for artist development: artispreneur.com
 
-## DAY 4 - Sat Dec 12 - Get it in writing
+## DAY 4 - Sat Dec 12 - Get it in writing - SCHEDULED 2026-12-27T14:00Z bufferPostId=6b3038b13b7750b7ea2dfc09
 The gig was agreed on a text thread. Then the venue "forgot" the second half of the fee.
 
 Professional musicians don't work on promises. Generate a real contract before you play: the date, the fee, the terms, both signatures. Five minutes now beats five weeks of chasing money later.

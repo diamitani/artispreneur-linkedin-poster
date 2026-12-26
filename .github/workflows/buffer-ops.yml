@@ -5,7 +5,7 @@ on:
     inputs:
       action:
         type: choice
-        options: [status, hold, release, drill]
+        options: [status, hold, hold-all, release, drill]
         default: status
       posts:
         description: "release only: id=dueAt,id=dueAt"

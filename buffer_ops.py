@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Containment controls for the Buffer queue (manual runs only).
 status: what is queued, on which channels, pause state, recent sends.
-hold:   move every scheduled post to draft (nothing publishes). Reversible.
+hold:   move scheduled LinkedIn posts to draft. Reversible.
+hold-all: same for every channel (if the key is being abused).
 release: put held drafts back: POSTS="id=2026-12-27T14:00:00.000Z,..."
 drill:  hold + release a throwaway post 30 days out, then delete it.
 This repo is public, so print no account details and no key labels."""
@@ -111,9 +112,11 @@ def drill():
 
 if __name__ == "__main__":
     action = os.environ.get("ACTION", "status")
-    if action == "hold":
+    if action in ("hold", "hold-all"):
         for org in orgs():
             for p in posts(org, ["scheduled"]):
+                if action == "hold" and p["channelId"] != CHANNEL:
+                    continue
                 print("holding", p["id"], p["dueAt"])
                 hold_one(p["id"])
     elif action == "release":

@@ -1,0 +1,27 @@
+name: buffer-ops
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        type: choice
+        options: [status, hold, release, drill]
+        default: status
+      posts:
+        description: "release only: id=dueAt,id=dueAt"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  ops:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+          OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
+          ACTION: ${{ inputs.action }}
+          POSTS: ${{ inputs.posts }}
+        run: python buffer_ops.py

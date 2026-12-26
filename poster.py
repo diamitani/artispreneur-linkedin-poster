@@ -203,6 +203,13 @@ def main():
         text = f.read()
     lines, blocks = parse_blocks(text)
 
+    # Never queue two posts for one day: stop if tomorrow is already covered.
+    for b in blocks:
+        m = re.match(r"(\d{4}-\d{2}-\d{2})", b["status_extra"]) if b["status"] == "SCHEDULED" else None
+        if m and m.group(1) >= tomorrow.isoformat():
+            print("already scheduled for %s; nothing to do" % m.group(1))
+            return 0
+
     # 1. Make sure there is an unposted block for tomorrow (or later).
     future_unposted = [
         b for b in blocks

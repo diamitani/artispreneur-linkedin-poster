@@ -38,7 +38,7 @@ Every artist is an entrepreneur. Art means business.
 
 artispreneur.com
 
-## DAY 5 - Sun Dec 13 - Learn the business
+## DAY 5 - Sun Dec 13 - Learn the business - SCHEDULED 2026-12-28T14:00Z bufferPostId=6b30f22e3e18cd5004a41b87
 Nobody teaches you the business side in band practice.
 
 The Academy is 17 courses and 500+ tutorials built for working musicians: royalties, publishing, booking, sync, taxes, release plans. Watch one on the way to the gig. Use it at the merch table that night.

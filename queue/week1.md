@@ -45,7 +45,7 @@ The Academy is 17 courses and 500+ tutorials built for working musicians: royalt
 
 Learn it free: artispreneur.com
 
-## DAY 6 - Mon Dec 14 - The daily brief
+## DAY 6 - Mon Dec 14 - The daily brief - SCHEDULED 2026-12-29T14:00Z bufferPostId=6b325f4e2947d6042061f14d
 Five minutes every morning: the music-business news that actually affects your income. Royalty changes, platform updates, who's paying and who isn't.
 
 Read it with your coffee. Walk in knowing what the room knows.

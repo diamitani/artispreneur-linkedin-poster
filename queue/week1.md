@@ -52,7 +52,7 @@ Read it with your coffee. Walk in knowing what the room knows.
 
 Free daily brief: artispreneur.com
 
-## DAY 7 - Tue Dec 15 - Your name, your site, your money
+## DAY 7 - Tue Dec 15 - Your name, your site, your money - SCHEDULED 2026-12-30T14:00Z bufferPostId=6b33a8ccbb8c9363381701d5
 A link-in-bio is not a career hub.
 
 Get your own artist site on Artispreneur: your music, your EPK, your booking info, one address you own. Then check what your catalog is earning with the royalty checker.
